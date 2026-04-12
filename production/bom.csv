@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J1,JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,1,Conn_01x04,C157926
+J2,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,1,Conn_01x03,
+"J3, J4",JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,2,Conn_01x02,
+"TP1, TP2, TP3",TestPoint_Keystone_5015_Micro_Mini,3,TestPoint,C2906768
+TP4,MountingHole_2.2mm_M2_Pad_Via,1,TestPoint,
