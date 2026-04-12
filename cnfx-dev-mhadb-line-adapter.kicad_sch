@@ -1366,7 +1366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0fd5da91-2659-47b9-b0f9-740c15b2664f")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 153.67 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1430,7 +1430,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1448,7 +1448,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2444f0a7-f9df-4609-b6e1-90c4a1437a7c")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 153.67 123.1899 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1512,7 +1512,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -1529,7 +1529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "317aeda0-bf5b-47ad-97c6-0594eef1033d")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 139.7 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1596,7 +1596,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -1614,7 +1614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a27c937-7211-447b-a0c8-051821b92f5d")
-		(property "Reference" "TP3"
+		(property "Reference" "TP2"
 			(at 130.81 110.9979 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1720,7 +1720,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "TP3")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -1739,7 +1739,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6956d6f1-fd77-4a4d-9b26-85d864586dfa")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 130.175 127 0)
 			(hide yes)
 			(show_name no)
@@ -1800,7 +1800,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -1819,7 +1819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9979fc41-c87a-4482-b7ca-b8e4ff3d688e")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 133.35 122.555 0)
 			(hide yes)
 			(show_name no)
@@ -1880,7 +1880,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -1899,7 +1899,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d1f5b35-d7a4-4fa6-9431-609e4e1d7cb4")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR01"
 			(at 124.46 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1960,7 +1960,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "#PWR05")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -1977,7 +1977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a7b3e63e-49d2-4ecd-8ec5-08b7b3f4552b")
-		(property "Reference" "TP4"
+		(property "Reference" "TP1"
 			(at 124.968 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2083,7 +2083,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "TP4")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -2101,7 +2101,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b723d29f-24e8-46b1-aff6-01da187eee20")
-		(property "Reference" "J3"
+		(property "Reference" "J1"
 			(at 117.856 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2214,7 +2214,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "J3")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -2232,7 +2232,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccf06ec2-da4e-4417-b427-c0c042aab9d8")
-		(property "Reference" "TP2"
+		(property "Reference" "TP3"
 			(at 156.21 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2338,7 +2338,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "TP2")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -2356,7 +2356,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9a67243-428a-439e-bc05-b9bd273444af")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR02"
 			(at 130.81 127 0)
 			(hide yes)
 			(show_name no)
@@ -2416,7 +2416,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "#PWR06")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -2435,7 +2435,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffce9354-3eeb-4791-a6c0-de8423d2d378")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR03"
 			(at 132.08 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -2496,7 +2496,7 @@
 		(instances
 			(project "cnfx-dev-mhadb-line-adapter"
 				(path "/0f81b577-8e15-47d9-a1df-261235a1c35d"
-					(reference "#PWR04")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
