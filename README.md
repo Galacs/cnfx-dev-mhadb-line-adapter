@@ -4,8 +4,10 @@ Dev MHADB Line sensor to standard cnfx connectors for the cnfx series
 
 ## Top preview
 
-<img width="1643" height="663" alt="image" src="https://github.com/user-attachments/assets/08180cf8-3aa5-48a3-8916-fe0adbd3ec19" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1408" height="793" alt="image" src="https://github.com/user-attachments/assets/d78d2d67-77a8-4968-b3da-06fc1fa961a6" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
